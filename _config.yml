@@ -1,0 +1,21 @@
+title: oficialandrericardo
+description: "Notícias quentes e passo a passo útil no celular, explicado de forma simples por Andre Ricardo."
+url: "https://oficialandrericardo.github.io"
+baseurl: "/andrericardo"
+lang: pt-BR
+timezone: America/Sao_Paulo
+permalink: /:title/
+markdown: kramdown
+author:
+  name: Andre Ricardo
+  url: "https://www.instagram.com/oficialandrericardo/"
+logo: /assets/avatar.jpg
+social:
+  name: Andre Ricardo
+  links:
+    - "https://www.instagram.com/oficialandrericardo/"
+    - "https://youtube.com/@oficialandrericardoyt"
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
