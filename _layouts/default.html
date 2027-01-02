@@ -1,7 +1,26 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#000000">
-{% seo %}
+{% assign share_title = page.title | default: site.title %}{% assign share_desc = page.description | default: site.description | strip_html | strip_newlines | truncate: 300 %}{% assign share_url = page.canonical_url | default: page.url | absolute_url %}{% assign share_img = page.image | default: '/assets/og/home-v6-stories.jpg' %}{% unless share_img contains '://' %}{% assign share_img = share_img | absolute_url %}{% endunless %}<title>{{ share_title | escape }} | oficialandrericardo</title>
+<meta name="description" content="{{ share_desc | escape }}">
+<link rel="canonical" href="{{ share_url }}">
+<meta property="og:title" content="{{ share_title | escape }}">
+<meta property="og:description" content="{{ share_desc | escape }}">
+<meta property="og:url" content="{{ share_url }}">
+<meta property="og:site_name" content="oficialandrericardo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+<meta property="og:image" content="{{ share_img }}">
+<meta property="og:image:secure_url" content="{{ share_img }}">
+{% if share_img contains '-stories.jpg' %}<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1088">
+<meta property="og:image:height" content="1920">{% endif %}
+<meta property="og:image:alt" content="{{ share_title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ share_title | escape }}">
+<meta name="twitter:description" content="{{ share_desc | escape }}">
+<meta name="twitter:image" content="{{ share_img }}">
+<meta name="twitter:image:alt" content="{{ share_title | escape }}">
 <link rel="icon" href="{{ '/assets/avatar.jpg' | relative_url }}">
 <link rel="manifest" href="{{ '/manifest.json' | relative_url }}">
 <link rel="alternate" type="application/rss+xml" title="oficialandrericardo" href="{{ '/rss.xml' | relative_url }}">
