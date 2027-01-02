@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Qual comando de voz você mais usa em casa? Conta aí 👇'
-image: /assets/og/comandos-amazon-alexa-bedrock-nova-v6-stories.jpg
+image: /assets/og/comandos-amazon-alexa-bedrock-nova-v99-stories.jpg
 relacionados:
 - href: ../curso-amazon-alexa-plus-bedrock-nova-completo/
   titulo: Curso de Amazon Alexa+, Bedrock e Nova

@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Qual comando você vai testar primeiro na Mistral? Conta aí 👇'
-image: /assets/og/comandos-mistral-le-chat-api-codestral-v6-stories.jpg
+image: /assets/og/comandos-mistral-le-chat-api-codestral-v99-stories.jpg
 relacionados:
 - href: ../curso-mistral-completo-passo-a-passo/
   titulo: Curso de Mistral completo

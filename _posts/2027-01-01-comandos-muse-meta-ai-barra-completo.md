@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 11
 pergunta: 'Qual comando com barra você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-muse-meta-ai-barra-completo-v6-stories.jpg
+image: /assets/og/comandos-muse-meta-ai-barra-completo-v99-stories.jpg
 relacionados:
 - href: ../curso-muse-meta-ai-completo-passo-a-passo/
   titulo: Curso de Muse (Meta AI) completo passo a passo

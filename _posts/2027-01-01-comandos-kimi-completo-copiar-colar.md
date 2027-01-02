@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS PRONTOS
 minutos: 10
 pergunta: 'Qual comando você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-kimi-completo-copiar-colar-v6-stories.jpg
+image: /assets/og/comandos-kimi-completo-copiar-colar-v99-stories.jpg
 relacionados:
 - href: ../curso-kimi-completo-passo-a-passo/
   titulo: Curso de Kimi completo passo a passo

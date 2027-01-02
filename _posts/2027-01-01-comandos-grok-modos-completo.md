@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: GUIA COMPLETO
 minutos: 10
 pergunta: 'Qual modo do Grok você mais usa: DeepSearch, Think ou Imagine? Conta aí 👇'
-image: /assets/og/comandos-grok-modos-completo-v6-stories.jpg
+image: /assets/og/comandos-grok-modos-completo-v99-stories.jpg
 relacionados:
 - href: ../curso-grok-completo-passo-a-passo/
   titulo: Curso de Grok completo passo a passo

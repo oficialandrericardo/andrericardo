@@ -9,7 +9,7 @@ categoria: Teoria Investigada
 badge: TEORIA INVESTIGADA
 minutos: 7
 pergunta: 'Você acredita que a IA vai passar a gente em poucos anos ou é exagero de bilionário? Conta aí 👇'
-image: /assets/og/previsoes-elon-musk-bill-gates-big-techs-v5-stories.jpg
+image: /assets/og/previsoes-elon-musk-bill-gates-big-techs-v99-stories.jpg
 relacionados:
 - href: ../ia-celular-daqui-a-um-ano/
   titulo: A IA no seu celular daqui a um ano

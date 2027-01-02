@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS REAIS
 minutos: 10
 pergunta: 'Você usaria uma IA japonesa no seu trabalho? Conta aí 👇'
-image: /assets/og/comandos-sakana-ai-fugu-namazu-marlin-v6-stories.jpg
+image: /assets/og/comandos-sakana-ai-fugu-namazu-marlin-v99-stories.jpg
 relacionados:
 - href: ../curso-sakana-ai-completo-passo-a-passo/
   titulo: Curso de Sakana AI completo

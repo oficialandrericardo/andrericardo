@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: COMANDOS PRONTOS
 minutos: 10
 pergunta: 'Qual comando você vai testar primeiro? Conta aí 👇'
-image: /assets/og/comandos-glm-zhipu-completo-copiar-colar-v6-stories.jpg
+image: /assets/og/comandos-glm-zhipu-completo-copiar-colar-v99-stories.jpg
 relacionados:
 - href: ../curso-glm-zhipu-completo-passo-a-passo/
   titulo: Curso de GLM completo passo a passo
