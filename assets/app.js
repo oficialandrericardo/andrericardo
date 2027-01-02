@@ -4,17 +4,49 @@ const fechaPainel=()=>{painel.hidden=true;btn.setAttribute('aria-expanded','fals
 btn.addEventListener('click',e=>{e.stopPropagation();const a=painel.hidden;painel.hidden=!a;btn.setAttribute('aria-expanded',String(a))});
 document.addEventListener('click',e=>{if(!painel.hidden&&!painel.contains(e.target))fechaPainel()});
 const folha=$('#folha'),copiar=$('#sh-copiar');
+async function copiarTexto(texto){
+  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(texto);return true}}catch(e){}
+  try{
+    const ta=document.createElement('textarea');
+    ta.value=texto;ta.setAttribute('readonly','');
+    ta.style.cssText='position:fixed;top:0;left:0;width:2px;height:2px;opacity:0.01;font-size:16px';
+    document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,texto.length);
+    const ok=document.execCommand&&document.execCommand('copy');
+    ta.remove();if(ok)return true;
+  }catch(e){}
+  try{
+    const inp=document.createElement('input');
+    inp.value=texto;inp.setAttribute('readonly','');
+    inp.style.cssText='position:fixed;top:0;left:0;width:2px;height:2px;opacity:0.01;font-size:16px';
+    document.body.appendChild(inp);inp.focus();inp.select();inp.setSelectionRange(0,texto.length);
+    const ok=document.execCommand&&document.execCommand('copy');
+    inp.remove();return !!ok;
+  }catch(e){return false}
+}
+function confirmaCopiado(btn,rotulo){
+  const antes=rotulo||btn.textContent;
+  btn.textContent='Link copiado \u2713';
+  setTimeout(()=>{btn.textContent=antes},2600);
+}
 function abreFolha(){const u=encodeURIComponent(location.href),t=encodeURIComponent(document.title.replace(/ \| oficialandrericardo$/,''));
-$('#sh-wa').href='https://wa.me/?text='+t+'%20'+u;$('#sh-x').href='https://twitter.com/intent/tweet?text='+t+'&url='+u;
+$('#sh-wa').href='https://api.whatsapp.com/send?text='+t+'%20'+u;$('#sh-x').href='https://twitter.com/intent/tweet?text='+t+'&url='+u;
 $('#sh-fb').href='https://www.facebook.com/sharer/sharer.php?u='+u;$('#sh-tg').href='https://t.me/share/url?url='+u+'&text='+t;
 copiar.textContent='Copiar link';folha.hidden=false;$('#sh-cancelar').focus()}
 const fechaFolha=()=>{folha.hidden=true};
 $$('[data-compartilhar]').forEach(b=>b.addEventListener('click',()=>{fechaPainel();abreFolha()}));
 $('#sh-cancelar').addEventListener('click',fechaFolha);
 folha.addEventListener('click',e=>{if(e.target===folha)fechaFolha()});
-copiar.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.title.replace(/ \| oficialandrericardo$/,'')+' @oficialandrericardo '+location.href);copiar.textContent='Link copiado ✓'}catch(e){copiar.textContent='Copie o endereço da barra do navegador'}});
-$('#sh-ig').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:document.title,url:location.href})}catch(e){}}
-else{try{await navigator.clipboard.writeText(location.href)}catch(e){}alert('Link copiado. Cole nos Stories do Instagram.')}});
+copiar.addEventListener('click',async()=>{
+  if(await copiarTexto(location.href)){confirmaCopiado(copiar,'Copiar link');return}
+  if(navigator.share){try{await navigator.share({title:document.title,url:location.href});return}catch(e){}}
+  copiar.textContent='Toque de novo pra copiar';
+});
+$('#sh-ig').addEventListener('click',async()=>{
+  if(navigator.share){try{await navigator.share({title:document.title,url:location.href});return}catch(e){if(e&&e.name==='AbortError')return}}
+  const btn=$('#sh-ig');
+  if(await copiarTexto(location.href)){btn.textContent='Link copiado \u2713 Cole no Instagram';setTimeout(()=>{btn.textContent='Instagram'},3200)}
+  else btn.textContent='Toque de novo pra copiar';
+});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){fechaPainel();if(!folha.hidden)fechaFolha()}});
 const subir=$('#subir');addEventListener('scroll',()=>{subir.hidden=scrollY<600},{passive:true});
 subir.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
@@ -37,7 +69,7 @@ if(v===v.toUpperCase()&&v.length>25){aviso.textContent='Sem caixa alta gritada: 
 for(const[re,msg]of regras){if(re.test(v)){aviso.textContent=msg;return}}
 aviso.textContent='';
 const texto=($('#pergunta-comentar').textContent.trim()+'\n'+v+'\n'+location.href);
-try{await navigator.clipboard.writeText(texto);aviso.textContent='Copiado ✓ Cole no Instagram que abriu.'}catch(e){aviso.textContent='Copie seu texto e cole no Instagram.'}
+if(await copiarTexto(texto)){aviso.textContent='Copiado ✓ Cole no Instagram que abriu.'}else{aviso.textContent='Toque de novo pra copiar.'}
 window.open('https://www.instagram.com/oficialandrericardo','_blank','noopener')})}
 /* Mini curso: progresso so neste aparelho */
 const aulas=$$('[data-aula]');
