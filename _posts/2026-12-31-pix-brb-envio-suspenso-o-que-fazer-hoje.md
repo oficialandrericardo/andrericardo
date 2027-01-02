@@ -9,7 +9,7 @@ categoria: Segurança no Celular
 badge: PIX SUSPENSO
 minutos: 4
 pergunta: 'Você usa o BRB ou conhece alguém que usa? O Pix aí voltou? Conta aí 👇'
-image: /assets/og/pix-brb-envio-suspenso-o-que-fazer-hoje-v5-stories.jpg
+image: /assets/og/pix-brb-envio-suspenso-o-que-fazer-hoje-v99-stories.jpg
 relacionados:
 - href: ../falso-pix-mei-5-mil-golpe-nao-pague-taxa/
   titulo: Falso Pix MEI de R$ 5 mil — não pague taxa
