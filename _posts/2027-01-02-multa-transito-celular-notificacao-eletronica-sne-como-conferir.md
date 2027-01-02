@@ -9,7 +9,7 @@ categoria: Celular e Economia
 badge: MULTA NO CELULAR
 minutos: 5
 pergunta: 'Você já conferiu o app CNH do Brasil neste ano ou ainda esperava a carta pelos Correios? Conta aí 👇'
-image: /assets/og/multa-transito-celular-notificacao-eletronica-sne-como-conferir-v7-stories.jpg
+image: /assets/og/multa-transito-celular-notificacao-eletronica-sne-como-conferir-v8-stories.jpg
 relacionados:
 - href: ../gov-br-7-segredos-que-brasileiro-nao-usa/
   titulo: 7 segredos do gov.br que brasileiro tem no celular e não usa
@@ -19,7 +19,7 @@ relacionados:
   titulo: 5 golpes no celular para ficar de olho em 2027
 ---
 <p><b>Resposta direta:</b> desde <b>01/01/2027</b>, a notificação de multa de trânsito no Brasil é <b>eletrônica por padrão</b>. Proprietários de veículo e condutores foram incluídos automaticamente no <b>Sistema de Notificação Eletrônica (SNE)</b>, mesmo quem nunca baixou o aplicativo. O aviso chega pelo <b>app CNH do Brasil</b> (antiga Carteira Digital de Trânsito) e pelo <b>e-mail cadastrado na conta gov.br</b>, e a consulta é gratuita também no <b>Portal de Serviços da Senatran</b>. O detalhe que pega muita gente: <b>você é considerado notificado 30 dias depois que a informação entra no sistema e a mensagem é enviada, mesmo que não abra o aplicativo</b>. Ou seja, esperar a carta pelos Correios pode custar o prazo de defesa, de indicação do condutor e até o desconto. O passo a passo para você ficar em dia está logo abaixo.</p>
-<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/multa-transito-celular-notificacao-eletronica-sne-como-conferir-v7.svg" alt="Arte Multa agora chega pelo celular: robô holográfico ao lado de um celular transparente com notificação de multa de trânsito e relógio de prazo, e os passos abra o CNH do Brasil, confira o e-mail gov.br, não pague por link e quer carta cancele o SNE." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
+<figure style="margin:1.2em 0"><img src="{{ site.baseurl }}/assets/visuais/multa-transito-celular-notificacao-eletronica-sne-como-conferir-v8.svg" alt="Arte Multa agora chega pelo celular: robô holográfico ao lado de um celular transparente com notificação de multa de trânsito e relógio de prazo, e os passos abra o CNH do Brasil, confira o e-mail gov.br, não pague por link e quer carta cancele o SNE." width="1088" height="1920" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:16px"><figcaption style="text-align:center;color:#9fb3bd;font-size:.9em;margin-top:.4em">Resumo visual — o passo a passo completo está no texto.</figcaption></figure>
 
 <h2>O que mudou, sem boato</h2>
 <ul>
