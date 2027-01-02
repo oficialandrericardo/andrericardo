@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já usa o ChatGPT todo dia ou vai começar agora? Conta aí 👇'
-image: /assets/og/curso-chatgpt-completo-passo-a-passo-v6-stories.jpg
+image: /assets/og/curso-chatgpt-completo-passo-a-passo-v99-stories.jpg
 relacionados:
 - href: ../comandos-gpt-chatgpt-codex-completo/
   titulo: Comandos do GPT e do Codex completo

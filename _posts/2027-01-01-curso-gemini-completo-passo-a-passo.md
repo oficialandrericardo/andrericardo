@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já criou um Gem seu ou vai criar o primeiro agora? Conta aí 👇'
-image: /assets/og/curso-gemini-completo-passo-a-passo-v6-stories.jpg
+image: /assets/og/curso-gemini-completo-passo-a-passo-v99-stories.jpg
 relacionados:
 - href: ../comandos-gemini-barra-completo/
   titulo: Comandos do Gemini com barra / completo

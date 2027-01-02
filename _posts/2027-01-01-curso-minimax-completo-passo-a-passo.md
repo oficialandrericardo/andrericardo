@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já testou o MiniMax ou o Hailuo? Conta aí 👇'
-image: /assets/og/curso-minimax-completo-passo-a-passo-v6-stories.jpg
+image: /assets/og/curso-minimax-completo-passo-a-passo-v99-stories.jpg
 relacionados:
 - href: ../comandos-minimax-completo-copiar-colar/
   titulo: Comandos do MiniMax prontos para copiar e colar

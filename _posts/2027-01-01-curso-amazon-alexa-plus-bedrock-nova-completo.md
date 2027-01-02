@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 10
 pergunta: 'Você tem Echo em casa ou quer conhecer a Alexa+? Conta aí 👇'
-image: /assets/og/curso-amazon-alexa-plus-bedrock-nova-completo-v6-stories.jpg
+image: /assets/og/curso-amazon-alexa-plus-bedrock-nova-completo-v99-stories.jpg
 relacionados:
 - href: ../comandos-amazon-alexa-bedrock-nova/
   titulo: Comandos da Alexa, Bedrock e Nova

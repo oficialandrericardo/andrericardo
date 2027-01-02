@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já conhecia o GLM da Zhipu? Conta aí 👇'
-image: /assets/og/curso-glm-zhipu-completo-passo-a-passo-v6-stories.jpg
+image: /assets/og/curso-glm-zhipu-completo-passo-a-passo-v99-stories.jpg
 relacionados:
 - href: ../comandos-glm-zhipu-completo-copiar-colar/
   titulo: Comandos do GLM prontos para copiar e colar

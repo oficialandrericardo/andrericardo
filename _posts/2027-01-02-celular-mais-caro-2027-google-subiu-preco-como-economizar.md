@@ -9,7 +9,7 @@ categoria: Celular e Economia
 badge: CELULAR MAIS CARO
 minutos: 5
 pergunta: 'Você pretende trocar de celular em 2027 ou vai segurar o seu mais um tempo? Conta aí 👇'
-image: /assets/og/celular-mais-caro-2027-google-subiu-preco-como-economizar-v19-stories.jpg
+image: /assets/og/celular-mais-caro-2027-google-subiu-preco-como-economizar-v99-stories.jpg
 relacionados:
 - href: ../whatsapp-lotado-liberar-espaco-sem-perder-conversa/
   titulo: WhatsApp lotado — liberar espaço sem perder conversa

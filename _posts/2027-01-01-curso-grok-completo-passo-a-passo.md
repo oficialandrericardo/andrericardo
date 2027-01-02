@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já testou o DeepSearch do Grok ou vai ser a primeira vez? Conta aí 👇'
-image: /assets/og/curso-grok-completo-passo-a-passo-v6-stories.jpg
+image: /assets/og/curso-grok-completo-passo-a-passo-v99-stories.jpg
 relacionados:
 - href: ../comandos-grok-modos-completo/
   titulo: Comandos e modos do Grok completo

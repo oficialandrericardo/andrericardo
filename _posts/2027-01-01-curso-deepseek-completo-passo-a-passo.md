@@ -9,7 +9,7 @@ categoria: Inteligência artificial
 badge: CURSO COMPLETO
 minutos: 12
 pergunta: 'Você já usou o DeepThink ou só o chat normal? Conta aí 👇'
-image: /assets/og/curso-deepseek-completo-passo-a-passo-v6-stories.jpg
+image: /assets/og/curso-deepseek-completo-passo-a-passo-v99-stories.jpg
 relacionados:
 - href: ../comandos-deepseek-botoes-deepthink-search-completo/
   titulo: Comandos do DeepSeek — DeepThink e Search explicados
